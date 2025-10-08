@@ -10,9 +10,12 @@ def gcd_extended(a, b):
         t0, t1 = t1, t0 - q * t1
     return a, s0, t0
 def main():
-    a = int(input("Введите первое число: "))
-    b = int(input("Введите второе число: "))
-    gcd_val, s, t = gcd_extended(a, b)
-    print(f"Расширенный алгоритм: {a}×({s}) + {b}×({t}) = {gcd_val}")
-    print(f"Проверка: {a}×{s} + {b}×{t} = {a * s + b * t}")
+    try:
+        a = int(input("Введите первое число: "))
+        b = int(input("Введите второе число: "))
+        gcd_val, s, t = gcd_extended(a, b)
+        print(f"Расширенный алгоритм: {a}×({s}) + {b}×({t}) = {gcd_val}")
+        print(f"Проверка: {a}×{s} + {b}×{t} = {a * s + b * t}")
+    except ValueError:
+        print("Ошибка: пожалуйста, введите целые числа.")
 main()
