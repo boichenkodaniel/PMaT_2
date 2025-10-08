@@ -9,6 +9,7 @@ def main():
         n = int(input("Введите число N: "))
         if n < 1:
             print("Число должно быть положительным.")
+            return
         print(f"Сумма нечетных чисел от 1 до {n} = {sum_odd_numbers(n)}")
     except ValueError:
         print("Ошибка: пожалуйста, введите целое число.")
